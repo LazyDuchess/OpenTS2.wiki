@@ -12,8 +12,8 @@ Try to keep the front-end (Unity specific code in this case) separate from the g
 * **OpenTS2.Content** contains content management, caching and assets. Here you can access the ContentManager, which lets you utilize game assets and interface with its filesystem.
 
 ## File System
-* **OpenTS2.Files** contains code for reading from and writing to files utilized by the game.
-  * **Formats.DBPF** contains code for writing to and reading package files and the resources they contain.
+* **OpenTS2.Files** contains code for reading from and writing to file formats utilized by the game.
+  * **Formats.DBPF** contains code for writing to and reading package files and codecs for the resources they contain.
 
 ## Unity Frontend
 * **OpenTS2.Unity** is the Unity frontend. Everything that depends on Unity assemblies should go here.
