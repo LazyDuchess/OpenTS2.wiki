@@ -17,3 +17,5 @@ Try to keep the front-end (Unity specific code in this case) separate from the g
 
 ## Unity Frontend
 * **OpenTS2.Unity** is the Unity frontend. Everything that depends on Unity assemblies should go here.
+  * **Game** contains game control and initialization components.
+  * **Tests** contains a few MonoBehaviour Components for testing.
