@@ -14,6 +14,7 @@ Try to keep the front-end (Unity specific code in this case) separate from the g
 ## File System
 * **OpenTS2.Files** contains code for reading from and writing to file formats utilized by the game.
   * **Formats.DBPF** contains code for writing to and reading package files and codecs for the resources they contain.
+  * **Formats.ARC** contains code for working with Playstation 2 Sims archives and resources.
 
 ## Unity Frontend
 * **OpenTS2.Unity** is the Unity frontend. Everything that depends on Unity assemblies should go here.
